@@ -1,5 +1,5 @@
 ## 简介
-**LocalStorage**是**Storage**接口的本地文件系统实现。
+**LocalStorage** 是接口 [Storage](Storage) 的本地文件系统实现，提供本地存储功能。
 
 ## 集成
 将依赖添加到Maven项目中：
@@ -12,7 +12,7 @@
 ```
 
 ## 使用方法
-LocalStorage的简单用例如下所示：
+LocalStorage 的简单用例如下所示：
 ```java
 package com.example.demo;
 
