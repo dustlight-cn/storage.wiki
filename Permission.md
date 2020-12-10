@@ -15,7 +15,7 @@
 | WRITABLE | 2 | 只写 |
 | PRIVATE | 0 | 不可读写 |
 | PUBLIC | 3 | 可读可写 |
-> 注意：权限值的意义对于不同的 [Storage](Storage) 实现可能有不同的意义。
+> 注意：权限值的意义对于不同 [Storage](Storage) 的实现可能有不同的意义。
 
 ## 方法
 ### 是否可读
