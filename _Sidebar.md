@@ -8,4 +8,3 @@
 * [实现模块](#实现模块)
   * [本地存储 - LocalStorage](LocalStorage)
   * [腾讯云对象存储 - TencentCloudObjectStorage](TencentCloudObjectStorage)
-* [获取帮助](Home#获取帮助)
