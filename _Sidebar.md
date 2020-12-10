@@ -1,5 +1,5 @@
-[首页](Home)
-* 核心组件
+* [首页](Home)
+* [核心组件](Home#核心组件)
   * [Storage](Storage)
   * [UrlStorage](UrlStorage)
   * [RestfulStorage](RestfulStorage)
