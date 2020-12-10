@@ -4,4 +4,5 @@
 * [Storage](Storage)
 * [StorableObject](StorableObject)
 * [UrlStorage](UrlStorage)
+* [RestfulStorage](RestfulStorage)
 * [Permission](Permission)
