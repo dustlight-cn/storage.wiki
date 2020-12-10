@@ -6,7 +6,7 @@
   * [获取对象权限](#获取对象权限])
 
 ## 简介
-**StorableObject** 由 [Storage](Storage) 的实现类所创建，提供输入输出流。
+**StorableObject** 是被存储与被管理的对象，由 [Storage](Storage) 的实现类所创建，它提供输入流与输出流的获取等。
 
 ## 方法
 ### 获取Key
