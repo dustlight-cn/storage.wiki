@@ -2,7 +2,7 @@
 **LocalStorage** 是接口 [Storage](Storage) 的本地文件系统实现，提供本地存储功能。
 
 ## 集成
-将依赖添加到Maven项目中：
+将依赖添加到 Maven 项目中：
 ```xml
 <dependency>
   <groupId>cn.dustlight.storage</groupId>
