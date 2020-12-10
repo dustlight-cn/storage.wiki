@@ -11,7 +11,7 @@
 
 ## 方法
 ### 创建对象
-> 创建一个对象（[StorableObject ](StorableObject)）。
+> 创建一个[对象](StorableObject)。
 ```java
 StorableObject create(String key, int permission) throws IOException;
 ```
@@ -19,10 +19,10 @@ StorableObject create(String key, int permission) throws IOException;
 | 参数名 | 类型 | 描述 |
 | ---- | ---- | ---- |
 | key | String | 对象的Key。（对于LocalStorage而言为文件路径） |
-| permission | int | 对象的权限，详情参考 [Permission](Permission)。 |
+| permission | int | 对象的[权限](Permission)。 |
 
 ### 获取对象
-> 获取一个对象（[StorableObject ](StorableObject)）。
+> 获取一个[对象](StorableObject)。
 ```java
 StorableObject get(String key) throws IOException;
 ```
@@ -32,7 +32,7 @@ StorableObject get(String key) throws IOException;
 | key | String | 对象的Key。（对于LocalStorage而言为文件路径） |
 
 ### 保存对象
-> 保存一个对象（[StorableObject ](StorableObject)），保留原对象的[权限](Permission)。
+> 1. 保存一个[对象](StorableObject)并保留原对象的[权限](Permission)，返回新的[对象](StorableObject)。
 ```java
 StorableObject put(String key, StorableObject source) throws IOException;
 ```
@@ -42,7 +42,7 @@ StorableObject put(String key, StorableObject source) throws IOException;
 | key | String | 对象的Key。（对于LocalStorage而言为文件路径） |
 | source | [StorableObject ](StorableObject) | 被保存的对象。 |
 
-> 保存一个对象（[StorableObject ](StorableObject)），并设置新的[权限](Permission)。
+> 2. 保存一个[对象](StorableObject)并设置新的[权限](Permission)，返回新的[对象](StorableObject)。
 ```java
 StorableObject put(String key, StorableObject source, int permission) throws IOException;
 ```
