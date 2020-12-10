@@ -54,8 +54,34 @@ StorableObject put(String key, StorableObject source, int permission) throws IOE
 | permission | int | 新的[权限](Permission)。|
 
 ### 删除对象
+> 删除一个对象。
+```java
+void remove(String key) throws IOException;
+```
+参数说明：
+| 参数名 | 类型 | 描述 |
+| ---- | ---- | ---- |
+| key | String | 对象的Key。（对于LocalStorage而言为文件路径） |
 
 ### 设置对象权限
+> 设置对象的[权限](Permission)。
+```java
+void setPermission(String key, int permission) throws IOException;
+```
+参数说明：
+| 参数名 | 类型 | 描述 |
+| ---- | ---- | ---- |
+| key | String | 对象的Key。（对于LocalStorage而言为文件路径） |
+| permission | int | 新的[权限](Permission)。|
 
 ### 检查对象是否存在
+> 检查对象是否存在，返回 true 或 false。
+```java
+boolean isExist(String key) throws IOException;
+```
+参数说明：
+| 参数名 | 类型 | 描述 |
+| ---- | ---- | ---- |
+| key | String | 对象的Key。（对于LocalStorage而言为文件路径） |
+
 
