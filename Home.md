@@ -1,8 +1,11 @@
 欢迎查看 Storage 的 wiki！
 
-## 核心接口与类
+## 核心组件
+### Storage 接口
 * [Storage](Storage)
-* [StorableObject](StorableObject)
 * [UrlStorage](UrlStorage)
 * [RestfulStorage](RestfulStorage)
+### StorableObject 接口
+* [StorableObject](StorableObject)
+### 权限
 * [Permission](Permission)
