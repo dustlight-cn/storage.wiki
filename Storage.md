@@ -7,7 +7,7 @@
   * [设置对象权限](#设置对象权限)
 
 ## 简介
-**Storage** 接口提供简单的方法对 [StorableObject](StorableObject) 进行存取与管理。
+**Storage** 接口是存储业务的核心接口，提供简单的方法对 [StorableObject](StorableObject) 进行存取与管理等。
 
 ## 方法
 ### 创建对象
@@ -83,5 +83,4 @@ boolean isExist(String key) throws IOException;
 | 参数名 | 类型 | 描述 |
 | ---- | ---- | ---- |
 | key | String | 对象的Key。（对于LocalStorage而言为文件路径） |
-
 
