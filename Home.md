@@ -26,3 +26,6 @@ Storage 是一个基于Java语言开发的Maven项目，它为Spring Boot项目�
 
 ### 腾讯云对象存储
 * [TencentCloudObjectStorage](TencentCloudObjectStorage)
+
+### 阿里云对象存储
+* [AlibabaCloudObjectStorage](AlibabaCloudObjectStorage)
